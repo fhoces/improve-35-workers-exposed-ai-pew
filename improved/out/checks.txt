@@ -1,0 +1,48 @@
+PART 1. Workers in information and technology, AI at work will ... them personally
+PASS  MAIN help more than hurt, percent: 31.93 against 32
+PASS  MAIN hurt more than help, percent: 10.86 against 11
+PASS  chart of page 19, ten industries, shares that round to the printed number: 40 against 40
+INFO  row 'All workers' of the chart, computed on employed: 18.8, 33.6, 16.7, 30.6; 0 of 4 round to the printed number
+INFO  row 'All workers' of the chart, computed on adults: 16.2, 30.5, 15.2, 37.6; 4 of 4 round to the printed number
+PASS  employed adults in the file: 6497 against 6497
+INFO  people in information and technology: 571
+PASS  must fail, item a in place of b: 21.10 and 26.05
+PASS  must fail, item c in place of b: 32.83 and 13.88
+PASS  must fail, industry 1 in place of 9: 13.71 and 16.70
+INFO  without weights: 32.75 and 11.56
+
+PART 2. Share of US workers in the jobs most exposed to AI, 2022
+PASS  MAIN share in the most exposed jobs, percent: 18.62 against 19
+PASS  share in the least exposed jobs, percent: 22.68 against 23
+PASS  O*NET occupations: 873 against 873
+INFO  six-digit occupations: 759 against 'about 750'; not placed in a CPS occupation: none
+MISS  CPS occupations ranked: 498 against 485
+MISS  most exposed occupations: 125 against 122
+MISS  least exposed occupations: 124 against 121
+MISS  workers in the ranked occupations, millions: 151.3 against 148
+MISS  all employed, millions: 158.9 against 158
+PASS  men in the most exposed jobs, millions (within 4 percent): 13.26 against 13.0
+PASS  women in the most exposed jobs, millions (within 4 percent): 14.90 against 14.6
+PASS  mechanical drafters, low: 2.16 against 2.16
+PASS  mechanical drafters, medium: 2.88 against 2.88
+PASS  mechanical drafters, high: 3.28 against 3.28
+MISS  shares by group on pages 6 and 13 that round to the printed number: 23 against 26
+INFO  largest distance from a printed share by group, in points: 0.80
+PASS  example occupations of page 44 in our group: 20 against 20
+INFO    no occupation of that name: none | outside our group: none
+PASS  example occupations of page 46 in our group: 20 against 20
+INFO    no occupation of that name: none | outside our group: none
+PASS  must fail, low list used as the high list: 23.10
+PASS  must fail, high and medium lists exchanged: 28.70
+INFO  wrong variant, sums of ratings in place of means: 19.00, which also rounds to 19; shares by group that round to the printed number: 10 of 26; men and women in the most exposed jobs, millions: 15.45 and 13.30
+INFO  random draws of 125 occupations: middle 25.0 percent, 2.9 percent of draws round to 19
+DIAG  composite weight PWCMPWGT: 18.63
+DIAG  simple means in place of employment weights: 18.64
+DIAG  one occupation fewer: 18.59; one more: 18.72
+DIAG  all employed with the composite weight, millions: 158.3 (the official 158 is made with it)
+DIAG  13 occupations left out at random, so that 485 remain, 2,000 times: middle 18.73, from 17.69 to 19.92; 69 percent round to 19
+DIAG  over all employed: 17.73
+INFO  CPS occupations with several members and simple means: 7
+INFO  CPS occupations with workers and no O*NET rating: 27, 7.6 million; largest: Software developers 2.08; Project management specialists 0.84; Social workers, all other 0.73; Sales representatives of services, except advertising, insurance, financial services, and travel 0.62; Taxi drivers 0.46; Financial and investment analysts 0.39
+
+RESULT  part 1 matches; part 2 matches

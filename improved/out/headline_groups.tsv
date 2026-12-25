@@ -1,0 +1,27 @@
+group	exposure	ours	rounds_to_printed
+All workers	least	22.68	passed
+Men	least	23.99	passed
+Women	least	21.2	failed
+White	least	18.88	passed
+Black	least	27.02	passed
+Hispanic	least	33.6	passed
+Asian	least	17.4	failed
+American Indian or Pacific Islander	least	25.43	failed
+Other	least	23.77	passed
+US born	least	20.79	passed
+Foreign born	least	31.33	passed
+All workers	most	18.62	passed
+Men	most	16.57	passed
+Women	most	20.92	passed
+White	most	20.48	passed
+Black	most	15.34	passed
+Hispanic	most	13.01	passed
+Asian	most	24.42	passed
+American Indian or Pacific Islander	most	15.63	passed
+Other	most	18.25	passed
+US born	most	19.48	passed
+Foreign born	most	14.67	passed
+25 and older, Less than HS	most	3.4	passed
+25 and older, HS grad	most	12.06	passed
+25 and older, Some college	most	19.34	passed
+25 and older, Bachelor's+	most	26.62	passed

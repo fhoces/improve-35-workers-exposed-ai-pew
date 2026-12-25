@@ -1,0 +1,19 @@
+file	address	date	sha256
+survey/W119_Dec22.zip	https://www.pewresearch.org/dataset/american-trends-panel-wave-119/ (free account, terms of use)	2026-11-20	3171064dc5a68f0be4bb5e2fc66563fc3ff6eee1fc1eaa04e1a45a18a1ecac71
+report/report.pdf	https://www.pewresearch.org/wp-content/uploads/sites/20/2023/07/st_2023.07.26_ai-and-jobs-1.pdf	2026-11-17	58c8aafb90597959d5051b39aa35d9d8eb6471982ab7bbd900d618ad6ef431bf
+printed/page19.tsv	typed by eye from the chart on PDF page 19 of the report, where the numbers are drawn and not text; used for one check only; not passed on	2026-12-25	fa43efaaf30b4f4fda5811a1ed7c022044f3238e3ad507141318e79bea8f0e11
+onet/db_27_3_text.zip	https://www.onetcenter.org/dl_files/database/db_27_3_text.zip	2026-12-25	98450a43c573c475fdbfecfc11cb4feeb20cb0d9c6d54e1a7973b35ece092b41
+cps/2022_Basic_CPS_Public_Use_Record_Layout_plus_IO_Code_list.txt	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/2022_Basic_CPS_Public_Use_Record_Layout_plus_IO_Code_list.txt	2026-12-10	ed98d01f7d301f32e750a2ba6c1e32756179c74f703a0703170997f1d514898f
+cps/jan22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/jan22pub.dat.gz	2026-12-10	4258e1bbe124202084194c20f29d9b31061cf5b4c024557ef47600d2da587085
+cps/feb22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/feb22pub.dat.gz	2026-12-10	8c9cc639a60264c508f8fb1156ba9b055dacd6b9d7e6565c088e492e0cb4b42d
+cps/mar22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/mar22pub.dat.gz	2026-12-10	bdee06c5ade9cc5d364bfbb83a919bbe6b8e7d2dd0dfaf5229b7dcad6e2b04c8
+cps/apr22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/apr22pub.dat.gz	2026-12-10	c3cbec8a64d7e642e112f01b93801bcb323a074503ef808d6af3b63dc2b37b99
+cps/may22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/may22pub.dat.gz	2026-12-10	895aa449dd111ce4d6e4e13314fc226dac28ff7751aabd0b0876f6d29908971e
+cps/jun22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/jun22pub.dat.gz	2026-12-10	a5e51023fdc74a17875b5d6fabf6d430d3d1e37feda26c07734108a3228de949
+cps/jul22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/jul22pub.dat.gz	2026-12-10	3e8453fbb6897ee4844966cbfe2c2c15cdd0e7c317c7cb503c1ee87cd783f70f
+cps/aug22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/aug22pub.dat.gz	2026-12-10	7cb0fb2301630c7a27641fecea8002714e6b834f6e7228e94690cba755086191
+cps/sep22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/sep22pub.dat.gz	2026-12-10	cac2b5d1b18cd51ad5e53c84cec51409507a0484f4c62e186526210f9b4a7cb7
+cps/oct22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/oct22pub.dat.gz	2026-12-10	0648fd18e889b0dda89e60f6f8bbb9ac32c8e4e5f01fa602b9912945a6f8578f
+cps/nov22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/nov22pub.dat.gz	2026-12-10	4703b551365f8523ea3c6b0cfe59701b0c6b49f0c7245cd7498331a3f1f41fdc
+cps/dec22pub.dat.gz	https://www2.census.gov/programs-surveys/cps/datasets/2022/basic/dec22pub.dat.gz	2026-12-10	f427affdabf080359d46331c9db78190322a15503dd104a2ba876fd073feda03
+bls/national_M2022_dl.xlsx	national_M2022_dl.xlsx of https://www.bls.gov/oes/special-requests/oesm22nat.zip (the site refuses scripts; this copy came with the public replication package of "The Simple Macroeconomics of AI" by Daron Acemoglu, folder data/raw/wage_data)	2026-12-10	19aadce804696b04d3df63215b89e112a9956c7ea3da7d5e23bd4ab1ad8d6a99

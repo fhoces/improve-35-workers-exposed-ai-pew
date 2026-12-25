@@ -1,0 +1,16 @@
+choice	taken	place_in_report	stated	effect
+S1 survey weight	WEIGHT_W119 as shipped	pages 34 to 37, method of the survey; readme of the file	yes	without weights 32.75 and 11.56
+S2 survey base	employed adults, full or part time	page 19, chart note	yes	none tested for the main number
+S3 industry	INDUSTRYCOMBO, code 9	page 19, chart	in part	industry 1: 13.71 and 16.70
+S4 item and base for no answer	the item about the respondent; no answer stays in the base	page 19, chart note	yes	other items: 21.10 and 26.05; 32.83 and 13.88
+H1 activity groups	the three lists of the report, read from the PDF	pages 27 and 28	yes	low list 23.10; high and medium exchanged 28.70
+H2 ratings	importance scale, all 873 occupations, flagged values kept	pages 26 and 29	in part	not tested
+H3 eight to six digits	simple mean	page 31, step 1	yes	none
+H4 crosswalk to CPS occupations	Census Bureau list in the 2022 CPS record layout, in place of the BLS crosswalk	page 31, step 2	yes, another source	498 occupations against 485; a stricter reading of the list gives 495 occupations and 18.66
+H5 weights of the crosswalk	BLS employment May 2022; simple mean when a member has no figure	page 31, step 2	in part, no year given	simple means 18.64
+H6 exposure	group mean over the sum of the three group means	pages 29 and 30	yes	sums in place of means 19.00, but 10 of 26 shares by group
+H7 occupations ranked	rated and with at least one worker in the 2022 files	page 31	in part	13 random ones left out: 17.69 to 19.92 in 95 percent of draws
+H8 cut	highest quarter, rounded up for the most and down for the least exposed	pages 6, 44 and 46	in part, from the printed 122 and 121	one fewer 18.59; one more 18.72
+H9 workers and weight	employed, 16 or older, main job, all classes of worker, final person weight, twelve months pooled	page 26	in part, weight not named	composite weight 18.63
+H10 base	workers in the ranked occupations	pages 15 and 31: 13 and 14.6 million over 148 million is 18.6 percent, over 158 million 17.5	not stated, follows from the printed numbers	all employed 17.73
+groups	single race not Hispanic, Hispanic of any race; US born includes born abroad to American parents and in the outlying areas	pages 6 and 13, notes	in part	side checks only
