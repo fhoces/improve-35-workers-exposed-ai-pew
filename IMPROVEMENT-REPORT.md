@@ -6,7 +6,7 @@
 | Authors | Pew Research Center, 2023 |
 | Version used | Report of 26 July 2023, corrected edition of 26 October 2023 (PDF, 50 pages), https://www.pewresearch.org/social-trends/2023/07/26/which-u-s-workers-are-more-exposed-to-ai-on-their-jobs/ |
 | Census score before | 4 of 7: code not published (scored on the survey result; the headline alone was at 3) |
-| Census score after | 6 of 7: both numbers are computed again and match; mark "our code; the authors' list of activities as printed; the Census Bureau's occupation list in place of the BLS crosswalk; the survey house's weights as shipped" |
+| Census score after | 7 of 7: both numbers are computed again and match (filed at 6 on 25 December 2026; the project lead ruled the same day: "7"); mark "our code; the authors' list of activities as printed; the Census Bureau's occupation list in place of the BLS crosswalk; the survey house's weights as shipped" |
 | Date | 25 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 4.34 dollars at API list prices: 2.24 for the searches, the code and its checks and 2.10 for the second check and this repository |
@@ -15,8 +15,9 @@
 The authors published their method, a list of rated work activities and the survey file, but no code. This repository adds code for the headline (the share of US
 workers in the jobs most exposed to AI) and for the survey result (what workers in information and technology expect from AI). The headline comes out at 18.62
 percent against the printed 19, and the survey result at 31.93 and 10.86 percent against the printed 32 and 11.
-What separates it from level 7: the headline uses another occupation list than the authors' crosswalk and takes their judgment of each activity as printed, and the
-survey shares use weights that come ready-made in the file.
+The headline uses another occupation list than the authors' crosswalk and takes their judgment of each activity as printed, and the survey shares use weights that
+come ready-made in the file. It was first filed at level 6 for these reasons. The project lead ruled on 25 December 2026 that the printed list of activities and the
+stand-in occupation list count as inputs for level 7 ("7"), so the study is at level 7 after improvement.
 
 ## 2. What the authors published
 - The report, with a full method statement (PDF pages 26 to 32) and the three lists of work activities with high, medium and low exposure (pages 27 and 28).
@@ -63,7 +64,7 @@ made-up data are in `test/`. The run was repeated from a clean copy with the sam
 
 **Second check (25 December 2026).** A second agent wrote its own code from the report and the inputs, before it opened this one. It got the same numbers: 31.93, 10.86,
 18.62 and 22.68, with 498 occupations and 151.3 million workers. No main number moved. Changes after the check:
-- The level went from 7, as first proposed, to 6.
+- The level went from 7, as first proposed, to 6. The project lead then set it at 7 (see the summary).
 - The wrong variant above was added to the code.
 - Printed chart numbers were taken out of the output files.
 - Two readings of printed targets had been corrected during the build: the row by education on page 6, and two spellings of example occupations. Both agree with the page.
